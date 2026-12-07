@@ -1,0 +1,984 @@
+[
+ {
+  "repo": "counter",
+  "title": "Tally Counter",
+  "description": "Tally counter for the browser and the terminal: adjustable step, keyboard shortcuts and a count saved between visits.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "python",
+   "counter",
+   "web-app",
+   "keyboard-shortcuts",
+   "localstorage"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/counter/",
+  "accent": "#d9480f"
+ },
+ {
+  "repo": "color-carousel",
+  "title": "Color Carousel",
+  "description": "Click to generate random web-safe colors and see each one's name and hex code applied to the page.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "colors",
+   "hex-color",
+   "random-generator",
+   "beginner-project"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/color-carousel/",
+  "accent": "#0b7285"
+ },
+ {
+  "repo": "lorem-ipsum-generator",
+  "title": "Lorem Ipsum Generator",
+  "description": "Generate any number of lorem ipsum placeholder paragraphs for mockups and layouts, ready to copy.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "lorem-ipsum",
+   "placeholder-text",
+   "generator",
+   "design-tools"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/lorem-ipsum-generator/",
+  "accent": "#2b8a3e"
+ },
+ {
+  "repo": "quiz-app",
+  "title": "Quiz App",
+  "description": "Multiple-choice quiz in the browser: answer each question, see right and wrong instantly, and get your score at the end.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "quiz",
+   "quiz-app",
+   "multiple-choice",
+   "web-app"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/quiz-app/",
+  "accent": "#c2255c"
+ },
+ {
+  "repo": "random-pwd-generator",
+  "title": "Random Password Generator",
+  "description": "Generate random passwords in the browser with a single click, ready to copy.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "password-generator",
+   "security",
+   "random",
+   "web-app"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/random-pwd-generator/",
+  "accent": "#1c64f2"
+ },
+ {
+  "repo": "reviews-carousel",
+  "title": "Reviews Carousel",
+  "description": "Testimonial carousel component: step through customer reviews with next, previous and random controls.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "carousel",
+   "testimonials",
+   "ui-component",
+   "slider"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/reviews-carousel/",
+  "accent": "#e67700"
+ },
+ {
+  "repo": "todo-app",
+  "title": "To-Do App",
+  "description": "To-do list in the browser: add tasks with Enter, check them off, remove them, and keep them saved between visits.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "todo-app",
+   "productivity",
+   "task-manager",
+   "web-app"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/todo-app/",
+  "accent": "#087f5b"
+ },
+ {
+  "repo": "weather-app",
+  "title": "Weather App",
+  "description": "Search any city for current temperature, humidity and conditions using the OpenWeatherMap API.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "weather",
+   "openweathermap-api",
+   "api",
+   "web-app"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/weather-app/",
+  "accent": "#c92a2a"
+ },
+ {
+  "repo": "srmgpacalc",
+  "title": "SRM GPA Calculator",
+  "description": "GPA calculator for SRM students: enter credits and grades per subject and get your semester GPA instantly.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "gpa-calculator",
+   "srm-university",
+   "students",
+   "calculator"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/srmgpacalc/",
+  "accent": "#1971c2"
+ },
+ {
+  "repo": "clipboard-copier",
+  "title": "Clipboard Copier",
+  "description": "Copy text to the clipboard with one click, with styles written in SCSS and compiled to CSS.",
+  "topics": [
+   "javascript",
+   "html",
+   "scss",
+   "clipboard",
+   "clipboard-api",
+   "ui-component"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/clipboard-copier/",
+  "accent": "#5c940d"
+ },
+ {
+  "repo": "thinkstrange",
+  "title": "ThinkStrange Website",
+  "description": "Website for ThinkStrange, a SaaS advisory firm that helps businesses select, implement, integrate and support cloud software.",
+  "topics": [
+   "website",
+   "html",
+   "css",
+   "javascript",
+   "saas",
+   "consulting",
+   "static-site"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/thinkstrange/",
+  "accent": "#a61e4d"
+ },
+ {
+  "repo": "quantum-edge",
+  "title": "QuantumEdge Systems",
+  "description": "Landing page for QuantumEdge Systems, a concept quantum-computing-as-a-service startup.",
+  "topics": [
+   "landing-page",
+   "html",
+   "quantum-computing",
+   "qcaas",
+   "startup",
+   "static-site"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/quantum-edge/",
+  "accent": "#0c8599"
+ },
+ {
+  "repo": "indiandynamics",
+  "title": "Indian Dynamics Website",
+  "description": "Website for Indian Dynamics, presenting adaptive intelligence systems for next-generation manufacturing.",
+  "topics": [
+   "website",
+   "html",
+   "css",
+   "javascript",
+   "manufacturing",
+   "artificial-intelligence",
+   "static-site"
+  ],
+  "kind": "app",
+  "live": "https://indiandynamics.in/",
+  "accent": "#e8590c"
+ },
+ {
+  "repo": "orggrid",
+  "title": "OrgGrid Website",
+  "description": "Marketing site for OrgGrid, a relationship-intelligence CRM for private equity, venture capital and investment banking.",
+  "topics": [
+   "website",
+   "crm",
+   "private-equity",
+   "venture-capital",
+   "html",
+   "css",
+   "javascript"
+  ],
+  "kind": "app",
+  "live": "https://www.orggrid.com/",
+  "accent": "#364fc7"
+ },
+ {
+  "repo": "18CSC305J-AI",
+  "title": "Artificial Intelligence Lab (18CSC305J)",
+  "description": "Python programs for the 18CSC305J AI lab: toy problems, search algorithms, constraint satisfaction and more, with a browsable index.",
+  "topics": [
+   "artificial-intelligence",
+   "python",
+   "search-algorithms",
+   "srm-university",
+   "lab-programs",
+   "coursework"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/18CSC305J-AI/",
+  "accent": "#d9480f"
+ },
+ {
+  "repo": "fundmywish",
+  "title": "FundMyWish",
+  "description": "Wish list with funding goals: add wishes, log contributions and track progress toward each goal, saved in your browser.",
+  "topics": [
+   "javascript",
+   "html",
+   "css",
+   "wishlist",
+   "crowdfunding",
+   "savings-tracker",
+   "localstorage"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/fundmywish/",
+  "accent": "#0b7285"
+ },
+ {
+  "repo": "cancelled",
+  "title": "Cancelled",
+  "description": "Vote trending celebrities up or down, watch live vote counts and join the discussion on who is getting cancelled.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "voting",
+   "social-app",
+   "gemini-api"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/cancelled/",
+  "accent": "#2b8a3e"
+ },
+ {
+  "repo": "certifiedcertificates",
+  "title": "Certified Certificates",
+  "description": "Explore and filter top IT certifications by domain and issuing organization in one dashboard.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "certifications",
+   "it-certifications",
+   "dashboard"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/certifiedcertificates/",
+  "accent": "#c2255c"
+ },
+ {
+  "repo": "cookbook",
+  "title": "One Cookbook to Rule Them All",
+  "description": "Search any dish and get an AI-generated recipe in seconds, shown in a clean, minimal layout.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "recipes",
+   "gemini-api",
+   "ai",
+   "search"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/cookbook/",
+  "accent": "#1c64f2"
+ },
+ {
+  "repo": "ewed",
+  "title": "eWed",
+  "description": "Make a playful placeholder marriage certificate with yourself and your favorite celebrity.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "certificate-generator",
+   "fun",
+   "gemini-api"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/ewed/",
+  "accent": "#e67700"
+ },
+ {
+  "repo": "findafund",
+  "title": "FindAFund",
+  "description": "Discover, search and filter Indian government grants across departments, with an AI assistant for questions.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "grants",
+   "india",
+   "government-schemes",
+   "gemini-api"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/findafund/",
+  "accent": "#087f5b"
+ },
+ {
+  "repo": "neolist",
+  "title": "neolist",
+  "description": "Material 3 to-do list with nested checklists, AI sub-task suggestions and Firebase cloud sync.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "todo-app",
+   "material-design",
+   "firebase",
+   "gemini-api"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/neolist/",
+  "accent": "#c92a2a"
+ },
+ {
+  "repo": "orggridapp",
+  "title": "OrgGrid App",
+  "description": "CRM to track connects and leads between startups, corporates and VCs, with import, export and filtering.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "crm",
+   "firebase",
+   "startups",
+   "venture-capital"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/orggridapp/",
+  "accent": "#1971c2"
+ },
+ {
+  "repo": "chettyandson",
+  "title": "Chetty & Son",
+  "description": "Classic, press-style website for Chetty & Son, a family-managed trust and fund management company.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "website",
+   "finance",
+   "asset-management"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/chettyandson/",
+  "accent": "#5c940d"
+ },
+ {
+  "repo": "fundlookup",
+  "title": "FundLookup",
+  "description": "Search grants, funds and schemes in one place, with detail views for each fund and grant.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "tailwindcss",
+   "grants",
+   "funding",
+   "search"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/fundlookup/",
+  "accent": "#a61e4d"
+ },
+ {
+  "repo": "handl",
+  "title": "Handl",
+  "description": "Check username availability across social platforms so a startup can claim one consistent handle.",
+  "topics": [
+   "react",
+   "typescript",
+   "vite",
+   "tailwindcss",
+   "username-checker",
+   "social-media",
+   "startups"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/handl/",
+  "accent": "#0c8599"
+ },
+ {
+  "repo": "college-dakhla",
+  "title": "College Dakhla",
+  "description": "Admissions guidance site for students: university selection, education loan help and B.Tech and MBBS admission support.",
+  "topics": [
+   "react",
+   "javascript",
+   "create-react-app",
+   "education",
+   "college-admissions",
+   "admission-guidance"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/college-dakhla/",
+  "accent": "#e8590c"
+ },
+ {
+  "repo": "srm-notes",
+  "title": "SRM Notes",
+  "description": "Notes app for SRM courses: write notes per subject, search them and keep them saved in your browser.",
+  "topics": [
+   "react",
+   "javascript",
+   "create-react-app",
+   "notes",
+   "srm-university",
+   "students"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/srm-notes/",
+  "accent": "#364fc7"
+ },
+ {
+  "repo": "swyam-patanga",
+  "title": "Swyam Patanga",
+  "description": "Aviation photography portfolio with military and commercial aircraft collections, built in React.",
+  "topics": [
+   "react",
+   "javascript",
+   "create-react-app",
+   "photography",
+   "aviation",
+   "portfolio"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/swyam-patanga/",
+  "accent": "#d9480f"
+ },
+ {
+  "repo": "json-filter-app",
+  "title": "JSON Filter App",
+  "description": "React app that filters a JSON list of records as you type and shows only the matches.",
+  "topics": [
+   "react",
+   "javascript",
+   "json",
+   "filter",
+   "search",
+   "create-react-app"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/json-filter-app/",
+  "accent": "#0b7285"
+ },
+ {
+  "repo": "quote-generator",
+  "title": "Quote Generator",
+  "description": "React app that shows quotes in sequential or random mode, one click at a time.",
+  "topics": [
+   "react",
+   "javascript",
+   "jsx",
+   "quotes",
+   "generator",
+   "create-react-app"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/quote-generator/",
+  "accent": "#2b8a3e"
+ },
+ {
+  "repo": "scsite",
+  "title": "Solution Challenge 2023 Site",
+  "description": "Event site for the Google Developer Student Clubs Solution Challenge 2023, built in React.",
+  "topics": [
+   "react",
+   "javascript",
+   "gdsc",
+   "google-solution-challenge",
+   "event-website"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/scsite/",
+  "accent": "#c2255c"
+ },
+ {
+  "repo": "fwdtech",
+  "title": "FwdTech",
+  "description": "Tech news site for startups, companies and industry trends, built in React.",
+  "topics": [
+   "react",
+   "javascript",
+   "news",
+   "technology",
+   "startups",
+   "create-react-app"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/fwdtech/",
+  "accent": "#1c64f2"
+ },
+ {
+  "repo": "spotify-clone",
+  "title": "Music Player UI",
+  "description": "Music streaming interface built with Next.js and Tailwind CSS: header, sidebar navigation and a library panel.",
+  "topics": [
+   "nextjs",
+   "react",
+   "typescript",
+   "tailwindcss",
+   "music-player",
+   "ui"
+  ],
+  "kind": "app",
+  "live": "https://sairohitp.github.io/spotify-clone/",
+  "accent": "#e67700"
+ },
+ {
+  "repo": "dhobermans",
+  "title": "dhobermans",
+  "description": "Website and installable web app for dhobermans, a laundry pickup and delivery service in Bangalore.",
+  "topics": [
+   "astro",
+   "typescript",
+   "pwa",
+   "laundry",
+   "cloudflare-workers",
+   "website"
+  ],
+  "kind": "app",
+  "live": null,
+  "accent": "#c92a2a"
+ },
+ {
+  "repo": "sairohit",
+  "title": "Sai Rohit Portfolio",
+  "description": "Personal portfolio site built with Astro: projects, experience and writing, with a dark theme.",
+  "topics": [
+   "astro",
+   "portfolio",
+   "typescript",
+   "personal-website",
+   "static-site"
+  ],
+  "kind": "app",
+  "live": null,
+  "accent": "#1971c2"
+ },
+ {
+  "repo": "progull",
+  "title": "Progull",
+  "description": "Site for Progull, agentic AI for zero-touch abend management across z/OS, CICS, DB2, JCL and ServiceNow.",
+  "topics": [
+   "tanstack-start",
+   "react",
+   "typescript",
+   "mainframe",
+   "servicenow",
+   "ai-agents"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/progull/",
+  "accent": "#a61e4d"
+ },
+ {
+  "repo": "fresh",
+  "title": "Fresh",
+  "description": "React Native and TypeScript starter app for iOS and Android, with tests and a project health check.",
+  "topics": [
+   "react-native",
+   "typescript",
+   "ios",
+   "android",
+   "mobile-app"
+  ],
+  "kind": "mobile",
+  "live": "https://sairohitp.github.io/fresh/",
+  "accent": "#0c8599"
+ },
+ {
+  "repo": "greenwealth",
+  "title": "Greenwealth",
+  "description": "SwiftUI iOS app for scheduling recyclable pickups, tracking past orders and climbing a leaderboard, backed by Supabase.",
+  "topics": [
+   "swift",
+   "swiftui",
+   "ios",
+   "supabase",
+   "recycling",
+   "sustainability"
+  ],
+  "kind": "mobile",
+  "live": "https://sairohitp.github.io/greenwealth/",
+  "accent": "#e8590c"
+ },
+ {
+  "repo": "greenwealth-pickup",
+  "title": "Greenwealth Pickup",
+  "description": "SwiftUI iOS app for Greenwealth pickup agents: view the pickup queue, complete pickups and verify them.",
+  "topics": [
+   "swift",
+   "swiftui",
+   "ios",
+   "supabase",
+   "logistics",
+   "recycling"
+  ],
+  "kind": "mobile",
+  "live": "https://sairohitp.github.io/greenwealth-pickup/",
+  "accent": "#364fc7"
+ },
+ {
+  "repo": "app-calculator",
+  "title": "Calculator App",
+  "description": "Cross-platform calculator app built with Flutter and Dart for Android, iOS, web and desktop.",
+  "topics": [
+   "flutter",
+   "dart",
+   "calculator",
+   "cross-platform",
+   "mobile-app",
+   "android",
+   "ios"
+  ],
+  "kind": "mobile",
+  "live": "https://sairohitp.github.io/app-calculator/",
+  "accent": "#d9480f"
+ },
+ {
+  "repo": "ios-student-materials",
+  "title": "iOS Student Materials",
+  "description": "Swift playgrounds and labs from an iOS development course, from Swift basics to building apps.",
+  "topics": [
+   "swift",
+   "ios",
+   "xcode",
+   "playgrounds",
+   "learning",
+   "coursework"
+  ],
+  "kind": "mobile",
+  "live": "https://sairohitp.github.io/ios-student-materials/",
+  "accent": "#0b7285"
+ },
+ {
+  "repo": "emotion-recognition",
+  "title": "Facial Emotion Recognition",
+  "description": "Real-time facial emotion detection from a webcam with DeepFace and OpenCV, shown in a Streamlit app.",
+  "topics": [
+   "python",
+   "deepface",
+   "opencv",
+   "streamlit",
+   "emotion-recognition",
+   "computer-vision"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/emotion-recognition/",
+  "accent": "#2b8a3e"
+ },
+ {
+  "repo": "smart-catalogue",
+  "title": "Smart Catalogue",
+  "description": "Identify an electronic product from a photo with OpenCV and scrape its brand, model and specifications with Scrapy.",
+  "topics": [
+   "python",
+   "opencv",
+   "scrapy",
+   "computer-vision",
+   "product-recognition",
+   "web-scraping"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/smart-catalogue/",
+  "accent": "#c2255c"
+ },
+ {
+  "repo": "product-recomm-sys",
+  "title": "Product Recommendation System",
+  "description": "Flask web app that recommends products from user ratings using cosine similarity with pandas and scikit-learn.",
+  "topics": [
+   "python",
+   "flask",
+   "recommendation-system",
+   "cosine-similarity",
+   "pandas",
+   "scikit-learn"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/product-recomm-sys/",
+  "accent": "#1c64f2"
+ },
+ {
+  "repo": "morsetranscriber",
+  "title": "Morse Transcriber",
+  "description": "Python program that translates text to Morse code and Morse code back to text.",
+  "topics": [
+   "python",
+   "morse-code",
+   "translator",
+   "cli",
+   "beginner-project"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/morsetranscriber/",
+  "accent": "#e67700"
+ },
+ {
+  "repo": "design-patterns",
+  "title": "Design Patterns in Python",
+  "description": "Creational, structural, behavioral and concurrency design patterns, each with a short, runnable Python example.",
+  "topics": [
+   "python",
+   "design-patterns",
+   "software-engineering",
+   "oop",
+   "learning"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/design-patterns/",
+  "accent": "#087f5b"
+ },
+ {
+  "repo": "problem-solving",
+  "title": "Problem Solving",
+  "description": "Solutions to CodeChef, HackerRank and LeetCode problems in Python and C++.",
+  "topics": [
+   "python",
+   "cpp",
+   "leetcode",
+   "hackerrank",
+   "codechef",
+   "competitive-programming"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/problem-solving/",
+  "accent": "#c92a2a"
+ },
+ {
+  "repo": "si-calc-script",
+  "title": "Simple Interest Calculator Script",
+  "description": "Shell script that calculates simple interest from principal, rate and time, from the IBM full-stack course.",
+  "topics": [
+   "shell",
+   "bash",
+   "calculator",
+   "simple-interest",
+   "coursera",
+   "ibm"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/si-calc-script/",
+  "accent": "#1971c2"
+ },
+ {
+  "repo": "eLIBi",
+  "title": "eLIBi Digital Library Index",
+  "description": "Electronic library catalogue in C: add books, list them, search by author and count the collection from the terminal.",
+  "topics": [
+   "c",
+   "library-management",
+   "cli",
+   "data-structures"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/eLIBi/",
+  "accent": "#5c940d"
+ },
+ {
+  "repo": "quantum-chess",
+  "title": "Quantum Chess",
+  "description": "Chess with quantum moves (superposition and entanglement) built with pygame, python-chess and Qiskit. Fork of an SRMIST project.",
+  "topics": [
+   "python",
+   "quantum-computing",
+   "qiskit",
+   "chess",
+   "game",
+   "pygame"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/quantum-chess/",
+  "accent": "#a61e4d"
+ },
+ {
+  "repo": "google-cloud",
+  "title": "Google Cloud Labs",
+  "description": "Notes and commands from Google Cloud labs: BigQuery ML, CI/CD, Cloud Endpoints and the Vertex AI PaLM API.",
+  "topics": [
+   "google-cloud",
+   "gcp",
+   "bigquery",
+   "vertex-ai",
+   "cicd",
+   "labs"
+  ],
+  "kind": "study",
+  "live": "https://sairohitp.github.io/google-cloud/",
+  "accent": "#0c8599"
+ },
+ {
+  "repo": "webclass",
+  "title": "webclass",
+  "description": "Learning management system design: Adobe XD artboards and pitch deck for course delivery and progress tracking.",
+  "topics": [
+   "ux-design",
+   "adobe-xd",
+   "edtech",
+   "learning-management-system",
+   "pitch-deck"
+  ],
+  "kind": "study",
+  "live": "https://sairohitp.github.io/webclass/",
+  "accent": "#e8590c"
+ },
+ {
+  "repo": "18CSC201J-DSA",
+  "title": "Data Structures and Algorithms (18CSC201J)",
+  "description": "Searching and sorting programs in C++ (binary, bubble, heap, insertion, merge, quick, radix) with test outputs.",
+  "topics": [
+   "data-structures",
+   "algorithms",
+   "cpp",
+   "srm-university",
+   "coursework"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/18CSC201J-DSA/",
+  "accent": "#364fc7"
+ },
+ {
+  "repo": "18CSC204J-DAA",
+  "title": "Design and Analysis of Algorithms (18CSC204J)",
+  "description": "Lecture material, lab manual and past test papers for the 18CSC204J Design and Analysis of Algorithms course.",
+  "topics": [
+   "algorithms",
+   "daa",
+   "srm-university",
+   "study-material",
+   "coursework"
+  ],
+  "kind": "study",
+  "live": "https://sairohitp.github.io/18CSC204J-DAA/",
+  "accent": "#d9480f"
+ },
+ {
+  "repo": "18CSC205J-OS",
+  "title": "Operating Systems Lab (18CSC205J)",
+  "description": "C programs for the 18CSC205J operating systems lab, organised by experiment with outputs.",
+  "topics": [
+   "operating-systems",
+   "c",
+   "linux",
+   "srm-university",
+   "lab-programs"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/18CSC205J-OS/",
+  "accent": "#0b7285"
+ },
+ {
+  "repo": "18CSC206J-SEPM",
+  "title": "Software Engineering and Project Management (18CSC206J)",
+  "description": "Lab records, lecture slides and past test papers for the 18CSC206J software engineering course.",
+  "topics": [
+   "software-engineering",
+   "project-management",
+   "srm-university",
+   "study-material"
+  ],
+  "kind": "study",
+  "live": "https://sairohitp.github.io/18CSC206J-SEPM/",
+  "accent": "#2b8a3e"
+ },
+ {
+  "repo": "18CSC302J-CN",
+  "title": "Computer Networks Lab (18CSC302J)",
+  "description": "C socket programs for the 18CSC302J networks lab (TCP/IP, UDP, ARP, FTP, remote commands) plus Packet Tracer files.",
+  "topics": [
+   "computer-networks",
+   "c",
+   "socket-programming",
+   "packet-tracer",
+   "srm-university"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/18CSC302J-CN/",
+  "accent": "#c2255c"
+ },
+ {
+  "repo": "18CSC303J-DBMS",
+  "title": "Database Management Systems Lab (18CSC303J)",
+  "description": "Weekly SQL and PL/SQL lab work for 18CSC303J: DDL to joins, views, triggers, cursors, procedures and ER diagrams.",
+  "topics": [
+   "sql",
+   "dbms",
+   "oracle",
+   "srm-university",
+   "lab-programs"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/18CSC303J-DBMS/",
+  "accent": "#1c64f2"
+ },
+ {
+  "repo": "18CSC304J-CD",
+  "title": "Compiler Design Lab (18CSC304J)",
+  "description": "Compiler design lab: lexical analyser, NFA and DFA, FIRST and FOLLOW, predictive, shift-reduce and LR(0) parsing, DAGs.",
+  "topics": [
+   "compiler-design",
+   "c",
+   "cpp",
+   "python",
+   "parsing",
+   "srm-university"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/18CSC304J-CD/",
+  "accent": "#e67700"
+ },
+ {
+  "repo": "18CSE310J-QC",
+  "title": "Quantum Computing (18CSE310J)",
+  "description": "Pure-Python quantum state-vector simulator for the 18CSE310J course: gates, measurement and a Bell state demo.",
+  "topics": [
+   "quantum-computing",
+   "python",
+   "qubits",
+   "quantum-gates",
+   "simulator",
+   "srm-university"
+  ],
+  "kind": "code",
+  "live": "https://sairohitp.github.io/18CSE310J-QC/",
+  "accent": "#087f5b"
+ }
+]
